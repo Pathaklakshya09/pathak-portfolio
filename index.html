@@ -3,253 +3,881 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Avery Lane | Web Developer & UI/UX Designer</title>
+  <title>Lakshya Pathak | Developer Portfolio</title>
   <meta
     name="description"
-    content="A cinematic 3D portfolio for Avery Lane, a web developer and UI/UX designer crafting immersive digital experiences."
+    content="Lakshya Pathak is a first-year engineering student building clean web interfaces, practical AI solutions, and scalable frontend experiences."
   >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@500;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@500;700;800&family=Exo+2:wght@400;500;600&display=swap"
     rel="stylesheet"
   >
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="loading-screen" id="loading-screen">
+    <div class="loading-panel">
+      <p class="eyebrow">Initializing portfolio</p>
+      <div class="loading-greeting">
+        <strong id="loading-greeting">नमस्ते</strong>
+      </div>
+      <div class="loading-progress">
+        <div class="loading-bar"><span id="loading-bar-fill"></span></div>
+        <div class="loading-percent" id="loading-percent">0%</div>
+      </div>
+      <pre><code>booting engineering_mode...
+loading interface...
+rendering systems...</code></pre>
+    </div>
+  </div>
+
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
   <div class="noise"></div>
 
   <header class="site-header">
     <a class="brand" href="#top">
       <span class="brand-mark"></span>
       <span class="brand-copy">
-        <strong>Avery Lane</strong>
+        <strong>Lakshya Pathak</strong>
         <span>Web Developer + UI/UX Designer</span>
       </span>
     </a>
-
     <nav class="site-nav" aria-label="Primary navigation">
-      <a href="#projects">Projects</a>
-      <a href="#process">Process</a>
       <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#building">Building</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main>
+    <section class="hero" id="top">
       <div class="hero-copy reveal">
-        <p class="eyebrow">Interactive portfolio 2026</p>
+        <p class="eyebrow">Engineering student portfolio</p>
+        <div class="status-badge">Open to internships</div>
         <h1>
-          I build digital worlds
-          <span>where code feels tactile and interfaces feel alive.</span>
+          Building clear digital systems
+          <span>with modern UI, real utility, and curiosity for AI.</span>
         </h1>
+        <p class="signature-line">
+          Engineering student building thoughtful web experiences and AI-first ideas.
+        </p>
         <p class="hero-text">
-          Web developer and UI/UX designer shaping immersive products, sharp design systems,
-          and high-converting experiences for brands that want more than a flat website.
+          I am Lakshya Pathak, a first-year college student focused on engineering,
+          web development, and AI-driven problem solving. I enjoy translating concepts
+          into practical, scalable experiences with clean design and strong logic.
         </p>
 
         <div class="hero-badges" aria-label="Specialties">
-          <span>Creative Frontend</span>
-          <span>3D Motion Systems</span>
-          <span>UX Strategy</span>
+          <span>Web Development</span>
+          <span>UI/UX Design</span>
+          <span>AI-driven Solutions</span>
+          <span>React + Node + Three.js</span>
         </div>
 
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore Projects</a>
-          <a class="button button-secondary" href="#contact">Book a Collaboration</a>
+          <a class="button button-primary" href="#projects">View Projects</a>
+          <a class="button button-secondary" href="Lakshya-Pathak-Resume.html" download>
+            Download Resume
+          </a>
+        </div>
+
+        <div class="code-panel">
+          <div class="code-panel-top">
+            <span></span><span></span><span></span>
+          </div>
+          <pre><code>const lakshya = {
+  track: "engineering",
+  build: ["web", "ai", "uiux"],
+  values: ["clarity", "logic", "structure"]
+};</code></pre>
+        </div>
+
+        <div class="current-build">
+          <span class="mini-label">Currently building</span>
+          <strong>IPL Stats Website</strong>
+          <p>Working on a cleaner, interactive cricket stats experience with strong data structure and UI clarity.</p>
         </div>
 
         <ul class="hero-metrics" aria-label="Highlights">
           <li>
-            <strong>8+</strong>
-            <span>Years crafting web products</span>
+            <strong><span class="counter" data-target="1">0</span>st Year</strong>
+            <span>Engineering student building practical technical skills</span>
           </li>
           <li>
-            <strong>34</strong>
-            <span>Launches across product, brand, and ecommerce</span>
+            <strong><span class="counter" data-target="3">0</span> Projects</strong>
+            <span>Focused on clean interfaces and meaningful interactions</span>
           </li>
           <li>
-            <strong>3D</strong>
-            <span>Experiments blending motion, story, and usability</span>
+            <strong><span class="counter" data-target="6">0</span> Focus Areas</strong>
+            <span>Learning through projects, systems, and experimentation</span>
           </li>
         </ul>
       </div>
 
-      <div class="scene-wrap reveal">
-        <div class="scene" id="scene">
-          <div class="scene-stars"></div>
-          <div class="holo-column"></div>
-          <div class="orb orb-a"></div>
-          <div class="orb orb-b"></div>
-          <div class="beam beam-left"></div>
-          <div class="beam beam-right"></div>
-          <div class="grid-plane"></div>
+      <div class="hero-visual reveal" id="hero-visual">
+        <div class="hero-orbits">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="particle-ring particle-ring-a"></div>
+          <div class="particle-ring particle-ring-b"></div>
+          <div class="hero-glow hero-glow-a"></div>
+          <div class="hero-glow hero-glow-b"></div>
+        </div>
 
-          <article class="floating-card card-main">
-            <span class="card-label">Featured build</span>
-            <h2>Nova Commerce</h2>
-            <p>3D storefront concept with motion-led storytelling and a modular checkout flow.</p>
-          </article>
+        <div class="portrait-shell" id="portrait-shell">
+          <div class="portrait-glow"></div>
+          <div class="portrait-card">
+            <img class="portrait-image" src="./pic.png" alt="Lakshya Pathak portrait">
+          </div>
+          <div class="portrait-chip chip-top">3D Hero Motion</div>
+          <div class="portrait-chip chip-bottom">Lakshya Pathak</div>
+        </div>
+      </div>
+    </section>
 
-          <article class="floating-card card-side">
-            <span class="card-label">UI system</span>
-            <h2>Vector OS</h2>
-            <p>A design language balancing dense workflows with editorial elegance.</p>
-          </article>
+    <section class="engineering-strip section">
+      <div class="engineering-grid reveal">
+        <article class="mini-panel">
+          <span class="mini-label">Discipline</span>
+          <strong>Engineering mindset</strong>
+          <p>System-driven thinking shaped by math, science, and structured problem solving.</p>
+        </article>
+        <article class="mini-panel">
+          <span class="mini-label">Focus</span>
+          <strong>Coding-based builds</strong>
+          <p>Frontend ideas and AI concepts grounded in logic, organization, and usability.</p>
+        </article>
+        <article class="mini-panel">
+          <span class="mini-label">Current path</span>
+          <strong>Learning by building</strong>
+          <p>Using projects to turn concepts into usable interfaces and interactive systems.</p>
+        </article>
+        <article class="mini-panel">
+          <span class="mini-label">Goal</span>
+          <strong>Internship ready</strong>
+          <p>Actively growing practical skills for engineering, product, and AI-focused work.</p>
+        </article>
+      </div>
+    </section>
 
-          <article class="floating-card card-bottom">
-            <span class="card-label">Product thinking</span>
-            <h2>Map user friction.</h2>
-            <p>Prototype fast, validate often, then ship interfaces that feel effortless.</p>
-          </article>
+    <section class="quote-section section" id="quote">
+      <div class="quote-card reveal">
+        <span class="quote-mark">"</span>
+        <div class="quote-copy">
+          <p class="eyebrow">Quote</p>
+          <h2>Build forward, no matter where you start.</h2>
+          <div class="quote-code">
+            <div class="code-panel-top">
+              <span></span><span></span><span></span>
+            </div>
+            <pre><code>if (circumstances.tryToStopYou()) {
+  keepBuilding();
+}
 
-          <div class="ring ring-one"></div>
-          <div class="ring ring-two"></div>
-          <div class="data-arc data-arc-one"></div>
-          <div class="data-arc data-arc-two"></div>
-          <div class="glow-core"></div>
+// Don't let your circumstances hold you back...</code></pre>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="marquee" aria-label="Capabilities">
       <div class="marquee-track">
-        <span>Creative Development</span>
-        <span>Design Systems</span>
-        <span>Frontend Architecture</span>
-        <span>Motion Prototyping</span>
-        <span>User Experience Strategy</span>
-        <span>Creative Development</span>
-        <span>Design Systems</span>
-        <span>Frontend Architecture</span>
+        <span>Engineering Mindset</span>
+        <span>Modern Web Interfaces</span>
+        <span>AI-driven Solutions</span>
+        <span>UI/UX Clarity</span>
+        <span>API Integration</span>
+        <span>Creative Frontend</span>
+        <span>Engineering Mindset</span>
+        <span>Modern Web Interfaces</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About me</p>
+        <h2>Focused on engineering, problem solving, and practical creation.</h2>
+      </div>
+      <div class="about-panel reveal">
+        <p>
+          I am a 1st year college student with a strong focus on engineering and technology,
+          currently preparing for competitive exams while actively building practical skills in
+          programming and problem-solving. My work centers around applying theoretical concepts
+          to real-world applications, particularly in web development and AI-driven solutions.
+        </p>
+        <p>
+          I approach projects with a structured mindset, prioritizing clarity, efficiency, and
+          usability. I am especially interested in creating systems that are both functional and
+          scalable, with clean UI/UX and meaningful user interaction.
+        </p>
+        <div class="about-signals" aria-label="Core strengths">
+          <span>Structured thinking</span>
+          <span>Scalable approach</span>
+          <span>Clean UI/UX focus</span>
+        </div>
       </div>
     </section>
 
     <section class="projects section" id="projects">
       <div class="section-heading reveal">
-        <p class="eyebrow">Selected work</p>
-        <h2>Three-dimensional storytelling, grounded in product clarity.</h2>
+        <p class="eyebrow">Projects</p>
+        <h2>Early-stage builds that reflect how I think, design, and solve.</h2>
       </div>
-
+      <div class="project-filters reveal" aria-label="Project filters">
+        <button class="filter-button is-active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="ai">AI</button>
+        <button class="filter-button" type="button" data-filter="web">Web</button>
+        <button class="filter-button" type="button" data-filter="uiux">UI/UX</button>
+        <button class="filter-button" type="button" data-filter="concept">Concept</button>
+      </div>
       <div class="project-grid">
-        <article class="project-card reveal">
-          <div class="project-visual gradient-amber"></div>
+        <article class="project-card reveal" data-tags="ai web uiux concept">
+          <div class="project-visual project-visual-1"></div>
           <div class="project-body">
-            <p class="project-type">Ecommerce / Frontend</p>
-            <h3>Luma Atelier</h3>
+            <p class="project-type">AI + Web Platform</p>
+            <h3>AI-Based IPL Stats Website</h3>
             <p>
-              Reframed a luxury commerce brand with scroll-based motion, immersive product reveals,
-              and a faster purchasing path.
+              Designed a concept-driven web platform to present IPL statistics in a
+              clean, interactive, and user-friendly format, with a strong focus on
+              clarity and usability.
             </p>
             <div class="project-meta">
-              <span>Immersive scroll</span>
-              <span>Luxury retail</span>
+              <span>Concept</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>UI/UX Design</span>
+              <span>Data Structuring</span>
             </div>
-            <ul>
-              <li>Three.js-inspired art direction</li>
-              <li>42% higher product engagement</li>
-            </ul>
+            <p class="project-outcome">
+              Structured player and team statistics for quick insights with intuitive navigation.
+            </p>
+            <button class="project-link" type="button" data-project="ipl">View Case Study</button>
           </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-visual gradient-cyan"></div>
+        <article class="project-card reveal" data-tags="ai concept">
+          <div class="project-visual project-visual-2"></div>
           <div class="project-body">
-            <p class="project-type">SaaS / UI-UX</p>
-            <h3>Metric Forge</h3>
+            <p class="project-type">AI Agent + Customer Flow</p>
+            <h3>AI Agent for Pet Grooming Website</h3>
             <p>
-              Designed a dense analytics workspace with clearer decision paths, role-based views,
-              and a system that scales across teams.
+              Developed a prompt-based AI assistant capable of handling customer queries,
+              service recommendations, and booking interactions for a pet grooming business.
             </p>
             <div class="project-meta">
-              <span>Data UX</span>
-              <span>Design systems</span>
+              <span>Prototype</span>
+              <span>Prompt Engineering</span>
+              <span>AI Workflow Design</span>
+              <span>Logic Building</span>
             </div>
-            <ul>
-              <li>Information architecture refresh</li>
-              <li>Component library + usability testing</li>
-            </ul>
+            <p class="project-outcome">
+              Built around automated customer interaction and context-based service recommendations.
+            </p>
+            <button class="project-link" type="button" data-project="pet">View Case Study</button>
           </div>
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-visual gradient-rose"></div>
+        <article class="project-card reveal" data-tags="ai concept uiux">
+          <div class="project-visual project-visual-3"></div>
           <div class="project-body">
-            <p class="project-type">Brand Experience / WebGL Concept</p>
-            <h3>Signal Studio</h3>
+            <p class="project-type">Concept + Knowledge Platform</p>
+            <h3>Gita Shloka Recommendation Platform</h3>
             <p>
-              Built a launch site that turned a static rebrand into an interactive narrative with
-              depth, rhythm, and stronger recall.
+              Conceptualized a platform that recommends Bhagavad Gita shlokas based on
+              user problems or emotional states, using logic-based categorization.
             </p>
             <div class="project-meta">
-              <span>Campaign launch</span>
-              <span>Motion identity</span>
+              <span>Concept</span>
+              <span>System Design</span>
+              <span>AI Logic Mapping</span>
+              <span>Content Structuring</span>
             </div>
-            <ul>
-              <li>Creative direction + responsive build</li>
-              <li>Motion framework for campaign reuse</li>
-            </ul>
+            <p class="project-outcome">
+              Designed around a problem-to-shloka mapping system and an immersive UI concept.
+            </p>
+            <button class="project-link" type="button" data-project="gita">View Case Study</button>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="process section" id="process">
+    <section class="skills section" id="skills">
       <div class="section-heading reveal">
-        <p class="eyebrow">How I work</p>
-        <h2>I treat interface design like worldbuilding.</h2>
+        <p class="eyebrow">Skills</p>
+        <h2>Technical ability paired with UI/UX awareness and logic-building.</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skills-card reveal">
+          <p class="project-type">Technical skills</p>
+          <div class="skill-meter-grid">
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 78%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/python/ffffff" alt="Python icon"></div>
+                </div>
+                <div>
+                  <strong>Python</strong>
+                  <span>78%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 82%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/javascript/ffffff" alt="JavaScript icon"></div>
+                </div>
+                <div>
+                  <strong>JavaScript</strong>
+                  <span>82%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 62%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/cplusplus/ffffff" alt="C plus plus icon"></div>
+                </div>
+                <div>
+                  <strong>C++</strong>
+                  <span>62%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 90%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/html5/ffffff" alt="HTML5 icon"></div>
+                </div>
+                <div>
+                  <strong>HTML</strong>
+                  <span>90%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 88%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/css3/ffffff" alt="CSS3 icon"></div>
+                </div>
+                <div>
+                  <strong>CSS</strong>
+                  <span>88%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 58%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/react/ffffff" alt="React icon"></div>
+                </div>
+                <div>
+                  <strong>React</strong>
+                  <span>58%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 52%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/nodedotjs/ffffff" alt="Node.js icon"></div>
+                </div>
+                <div>
+                  <strong>Node.js</strong>
+                  <span>52%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 72%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/git/ffffff" alt="Git icon"></div>
+                </div>
+                <div>
+                  <strong>Git/GitHub</strong>
+                  <span>72%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 66%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/threedotjs/ffffff" alt="Three.js icon"></div>
+                </div>
+                <div>
+                  <strong>Three.js</strong>
+                  <span>66%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 57%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/typescript/ffffff" alt="TypeScript icon"></div>
+                </div>
+                <div>
+                  <strong>TypeScript</strong>
+                  <span>57%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 61%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/mysql/ffffff" alt="MySQL icon"></div>
+                </div>
+                <div>
+                  <strong>SQL / Data Basics</strong>
+                  <span>61%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skills-card reveal">
+          <p class="project-type">Specialized areas</p>
+          <div class="skill-meter-grid">
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 84%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/figma/ffffff" alt="Figma icon"></div>
+                </div>
+                <div>
+                  <strong>UI/UX Design</strong>
+                  <span>84%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 76%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/postman/ffffff" alt="Postman icon"></div>
+                </div>
+                <div>
+                  <strong>API Handling</strong>
+                  <span>76%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 73%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/databricks/ffffff" alt="Databricks icon"></div>
+                </div>
+                <div>
+                  <strong>Data Integration</strong>
+                  <span>73%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 86%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/leetcode/ffffff" alt="LeetCode icon"></div>
+                </div>
+                <div>
+                  <strong>Logic Building</strong>
+                  <span>86%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 71%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/openai/ffffff" alt="OpenAI icon"></div>
+                </div>
+                <div>
+                  <strong>Small AI Agents</strong>
+                  <span>71%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 83%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/framer/ffffff" alt="Framer icon"></div>
+                </div>
+                <div>
+                  <strong>Modern Interfaces</strong>
+                  <span>83%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 74%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/openai/ffffff" alt="OpenAI icon"></div>
+                </div>
+                <div>
+                  <strong>Prompt Engineering</strong>
+                  <span>74%</span>
+                </div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-head">
+                <div class="skill-ring" style="--progress: 68%;">
+                  <div class="skill-icon"><img src="https://cdn.simpleicons.org/vercel/ffffff" alt="Vercel icon"></div>
+                </div>
+                <div>
+                  <strong>Deployment Workflow</strong>
+                  <span>68%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="learning section" id="learning">
+      <div class="section-heading reveal">
+        <p class="eyebrow">What I'm Learning Now</p>
+        <h2>Sharpening engineering logic, frontend depth, and AI workflow thinking.</h2>
+      </div>
+      <div class="learning-grid reveal">
+        <article class="learning-card">
+          <h3>React and component thinking</h3>
+          <p>Learning how to structure scalable interfaces and improve frontend architecture.</p>
+        </article>
+        <article class="learning-card">
+          <h3>AI assistant workflows</h3>
+          <p>Exploring prompt design, response logic, and user-focused AI interaction patterns.</p>
+        </article>
+        <article class="learning-card">
+          <h3>Analytical problem solving</h3>
+          <p>Strengthening structured reasoning through PCM preparation and engineering fundamentals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="exploring section" id="exploring">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Currently Exploring</p>
+        <h2>Topics and tools I am actively pushing deeper right now.</h2>
+      </div>
+      <div class="exploring-grid reveal">
+        <article class="learning-card">
+          <h3>Three.js and interactive motion</h3>
+          <p>Understanding how depth, scene composition, and movement can improve storytelling on the web.</p>
+        </article>
+        <article class="learning-card">
+          <h3>Prompt-driven product logic</h3>
+          <p>Designing assistant flows that feel helpful, contextual, and structured around user tasks.</p>
+        </article>
+        <article class="learning-card">
+          <h3>Responsive engineering systems</h3>
+          <p>Building cleaner frontend layouts that stay sharp across devices without losing hierarchy.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="building section" id="building">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Currently Building</p>
+        <h2>Developing an IPL stats experience that feels clear, fast, and useful.</h2>
+      </div>
+      <div class="ai-panel reveal">
+        <p>
+          Right now, I am working on the IPL Stats Website as a practical build that combines
+          structured data presentation, UI clarity, and frontend thinking. The goal is to make
+          player and team statistics easier to scan, compare, and understand.
+        </p>
+        <p>
+          This project reflects the kind of product work I enjoy most: taking dense information,
+          organizing it thoughtfully, and shaping it into an interface that feels intuitive.
+        </p>
+      </div>
+    </section>
+
+    <section class="timeline section" id="journey">
+      <div class="section-heading reveal">
+        <p class="eyebrow">My Journey</p>
+        <h2>A growing path through learning, discipline, and engineering ambition.</h2>
       </div>
 
+      <div class="timeline-wrap reveal">
+        <div class="timeline-bar">
+          <div class="timeline-bar-fill"></div>
+        </div>
+
+        <div class="timeline-track" aria-label="Timeline tabs">
+          <button class="timeline-stop is-active" type="button" aria-label="Show 2009 milestone">2009</button>
+          <button class="timeline-stop" type="button" aria-label="Show 2024 milestone">2024</button>
+          <button class="timeline-stop" type="button" aria-label="Show 2026 milestone">2026</button>
+          <button class="timeline-stop" type="button" aria-label="Show August 2026 milestone">Aug 2026</button>
+        </div>
+
+        <div class="timeline-slider" id="timeline-slider">
+          <article class="timeline-card is-active">
+            <span class="timeline-year">2009</span>
+            <h3>Born on 2 February</h3>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-year">2024</span>
+            <h3>Completed Class 10 from St. Teresa School, Indirapuram</h3>
+            <p>Developed a strong foundation in Mathematics and Science.</p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-year">2026</span>
+            <h3>Completed Class 12 (PCM)</h3>
+            <p>Focused on analytical problem-solving and engineering preparation.</p>
+          </article>
+
+          <article class="timeline-card">
+            <span class="timeline-year">August 2026</span>
+            <h3>Began undergraduate journey in engineering (B.Tech)</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="terminal section" id="terminal">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Terminal</p>
+        <h2>A quick developer snapshot of where my focus is right now.</h2>
+      </div>
+      <div class="terminal-panel reveal">
+        <div class="code-panel-top">
+          <span></span><span></span><span></span>
+        </div>
+        <pre><code id="terminal-output">> current_focus
+IPL Stats Website
+
+> next_goal
+internship + stronger frontend systems
+
+> mindset
+keep learning, keep building</code></pre>
+      </div>
+    </section>
+
+    <section class="values section" id="values">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Values</p>
+        <h2>I value clarity, structure, usability, and meaningful interaction.</h2>
+      </div>
+      <div class="values-grid reveal">
+        <article class="value-card">
+          <h3>Clarity</h3>
+          <p>I want products and interfaces to communicate simply and reduce confusion.</p>
+        </article>
+        <article class="value-card">
+          <h3>Structure</h3>
+          <p>I prefer organized logic, scalable systems, and clear problem breakdowns.</p>
+        </article>
+        <article class="value-card">
+          <h3>Usability</h3>
+          <p>Design should help users act faster, think less, and trust the experience more.</p>
+        </article>
+        <article class="value-card">
+          <h3>Meaningful interaction</h3>
+          <p>I like interactions that support the product experience instead of distracting from it.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="why-work section" id="why-work">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Why Work With Me</p>
+        <h2>I bring a student’s hunger to learn with a builder’s mindset to execute.</h2>
+      </div>
+      <div class="values-grid reveal">
+        <article class="value-card">
+          <h3>Strong learning velocity</h3>
+          <p>I adapt quickly, absorb technical concepts fast, and improve through hands-on building.</p>
+        </article>
+        <article class="value-card">
+          <h3>Logic-first mindset</h3>
+          <p>I enjoy breaking systems into smaller parts and solving problems in a structured way.</p>
+        </article>
+        <article class="value-card">
+          <h3>Design awareness</h3>
+          <p>I care about usability and visual clarity, not just getting something to work technically.</p>
+        </article>
+        <article class="value-card">
+          <h3>Practical AI interest</h3>
+          <p>I am interested in AI features that solve real tasks through better workflows and better decisions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="ai-thinking section" id="ai-thinking">
+      <div class="section-heading reveal">
+        <p class="eyebrow">How I Think About AI Products</p>
+        <h2>AI should be useful, contextual, and designed around real user problems.</h2>
+      </div>
+      <div class="ai-panel reveal">
+        <p>
+          I am interested in AI when it helps organize information, guide a task, or improve
+          decision-making with clarity. I see AI as a structured layer inside a product, not as
+          a feature that should exist only for novelty.
+        </p>
+        <p>
+          That is why many of my ideas focus on assistant flows, recommendation systems, and
+          logic-based categorization. My goal is to build AI experiences that feel practical,
+          understandable, and genuinely helpful.
+        </p>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Process</p>
+        <h2>My learning and building style is grounded in clarity and iteration.</h2>
+      </div>
       <div class="process-grid">
         <article class="process-card reveal">
           <span>01</span>
-          <h3>Discover the tension</h3>
-          <p>I find the mismatch between what users need, what the brand promises, and what the product currently says.</p>
+          <h3>Think structurally</h3>
+          <p>
+            I approach problems by first understanding the system, the user flow,
+            and the smallest useful version worth building.
+          </p>
         </article>
         <article class="process-card reveal">
           <span>02</span>
-          <h3>Prototype the feeling</h3>
-          <p>I sketch systems, movement, and interaction beats early so the experience has a point of view before polish begins.</p>
+          <h3>Design for clarity</h3>
+          <p>
+            I prefer interfaces that feel clean, modern, and easy to use, with
+            visual choices supporting usability instead of distracting from it.
+          </p>
         </article>
         <article class="process-card reveal">
           <span>03</span>
-          <h3>Engineer the detail</h3>
-          <p>I translate concept into scalable frontend structure with accessibility, responsiveness, and performance in mind.</p>
+          <h3>Build with purpose</h3>
+          <p>
+            I focus on practical implementation, scalable logic, and interactions
+            that make a product feel thoughtful and complete.
+          </p>
         </article>
-      </div>
-    </section>
-
-    <section class="about section" id="about">
-      <div class="about-panel reveal">
-        <div>
-          <p class="eyebrow">Profile</p>
-          <h2>Designer's eye. Developer's discipline.</h2>
-        </div>
-        <p>
-          I work at the intersection of interface design, creative code, and product thinking.
-          The goal is never motion for motion's sake. It is building experiences that are memorable,
-          intuitive, and unmistakably intentional.
-        </p>
-        <div class="about-signals" aria-label="Core strengths">
-          <span>System thinker</span>
-          <span>Rapid prototyper</span>
-          <span>Detail-obsessed builder</span>
-        </div>
       </div>
     </section>
 
     <section class="contact section" id="contact">
-      <div class="contact-card reveal">
-        <p class="eyebrow">Let's build</p>
-        <h2>Have a product, brand, or launch that deserves more depth?</h2>
-        <p>
-          Available for freelance collaborations, design-led frontend work, and full portfolio-grade web experiences.
-        </p>
-        <a class="button button-primary" href="mailto:averylane@studio.dev">averylane@studio.dev</a>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Available for internships, freelance work, and collaborative student projects.</h2>
+          <p class="contact-intro">
+            Looking for opportunities in web development, UI/UX, and AI-driven product work where I can keep learning by building.
+          </p>
+          <div class="contact-list">
+            <a href="mailto:pathaklakshya920@gmail.com">pathaklakshya920@gmail.com</a>
+            <a href="tel:9971395493">+91 99713 95493</a>
+          </div>
+          <div class="contact-socials" aria-label="Social profiles">
+            <a
+              class="contact-social"
+              href="https://github.com/Pathaklakshya09"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.09 3.29 9.4 7.86 10.93.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.71.08-.71 1.15.08 1.75 1.19 1.75 1.19 1.02 1.76 2.68 1.25 3.33.95.1-.74.4-1.25.72-1.54-2.56-.29-5.25-1.29-5.25-5.74 0-1.27.45-2.31 1.19-3.13-.12-.29-.52-1.48.11-3.08 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.79.12 3.08.74.82 1.19 1.86 1.19 3.13 0 4.46-2.69 5.45-5.26 5.74.41.36.77 1.05.77 2.12 0 1.53-.01 2.75-.01 3.12 0 .31.2.67.8.56a11.55 11.55 0 0 0 7.84-10.93C23.5 5.66 18.35.5 12 .5Z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              class="contact-social"
+              href="https://www.linkedin.com/in/lakshya-pathak-0857142a4/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.98 3.5A2.49 2.49 0 0 0 2.5 6a2.5 2.5 0 1 0 4.99 0A2.49 2.49 0 0 0 4.98 3.5ZM2.9 8.75h4.17V21.5H2.9Zm6.79 0h4v1.74h.06c.56-1.06 1.92-2.18 3.95-2.18 4.23 0 5.01 2.78 5.01 6.4v6.79h-4.17v-6.02c0-1.44-.02-3.29-2-3.29-2.01 0-2.32 1.57-2.32 3.19v6.12H9.69Z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="mailto:pathaklakshya920@gmail.com">
+              Email Me
+            </a>
+            <a class="button button-secondary" href="Lakshya-Pathak-Resume.html" download>
+              Download Resume
+            </a>
+          </div>
+        </div>
+
+        <form
+          class="contact-form reveal"
+          action="mailto:pathaklakshya920@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <p class="project-type">Quick message</p>
+          <label>
+            <span>Name</span>
+            <input name="name" type="text" placeholder="Your name">
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" placeholder="you@example.com">
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Tell me about the collaboration or opportunity."
+            ></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send via Email</button>
+        </form>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <strong>Lakshya Pathak</strong>
+        <p>Engineering student portfolio focused on coding, UI/UX, and AI-driven ideas.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:pathaklakshya920@gmail.com">Email</a>
+        <a href="https://github.com/Pathaklakshya09" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/lakshya-pathak-0857142a4/" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close">x</button>
+      <p class="project-type" id="modal-type"></p>
+      <h3 id="modal-title"></h3>
+      <div class="modal-visual" id="modal-visual">
+        <span>Case Study Preview</span>
+      </div>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-block">
+        <strong>Problem</strong>
+        <p id="modal-problem"></p>
+      </div>
+      <div class="modal-block">
+        <strong>Approach</strong>
+        <p id="modal-approach"></p>
+      </div>
+      <div class="modal-block">
+        <strong>Tools Used</strong>
+        <p id="modal-tools"></p>
+      </div>
+      <div class="modal-block">
+        <strong>What I Learned</strong>
+        <p id="modal-learned"></p>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
